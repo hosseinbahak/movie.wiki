@@ -1,4 +1,4 @@
-## Python dependencies
+### Python dependencies
 * Python 3.8.6
 * asgire 3.3.1
 * Django 3.1.3
