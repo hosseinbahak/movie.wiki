@@ -1,4 +1,4 @@
-# How to run Moovie app :)
+## How to run Moovie app :)
 
 To run Moovie in development mode; Just use steps below:
 
@@ -18,7 +18,7 @@ To run Moovie in development mode; Just use steps below:
 4. Run `Moovie` using `python manage.py runserver`
 5. Go to [http://localhost:8000](http://localhost:8000) to see your Moovie version.
 
-# Run tests
+## Run tests
 
 To run tests in Moovie simply use `python manage.py test`.
 
