@@ -1,4 +1,4 @@
-## How to run Moovie app :)
+## How to run Moovie.
 
 To run Moovie in development mode; Just use steps below:
 
@@ -15,7 +15,7 @@ To run Moovie in development mode; Just use steps below:
   python manage.py migrate  # Create database tables
   ```
 
-4. Put your Dataset files in SE2/moovie directory. You can get csv files from this link.[Movie Dataset](https://www.kaggle.com/rounakbanik/the-movies-dataset)
+4. Put your Dataset files in `SE2/moovie` directory. You can get csv files from this link. [Movie Dataset](https://www.kaggle.com/rounakbanik/the-movies-dataset)
 5. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
 6. Run `Moovie` using `python manage.py runserver`
 7. Go to [http://localhost:8000](http://localhost:8000) to see your Moovie version.
