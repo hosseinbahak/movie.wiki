@@ -7,4 +7,4 @@
 * pytz 2020.4
 * sqlparse 0.4.1
 
-You can also check out the `SE2/moovie/requirements.txt`.
+You can also check out the `SE2/moovie/requirements.txt` file.
