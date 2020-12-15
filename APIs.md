@@ -1,8 +1,4 @@
-Documentations for APIs.
-
-# Readme for all APIs
-
-This is a readme for APIs.
+# Documentations for APIs.
 
 ## /api/Actors/
 
