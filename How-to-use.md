@@ -4,7 +4,7 @@ To run Moovie in development mode; Just use steps below:
 
 1. Install `python3`, `pip`, `virtualenv` in your system.
 2. Clone the project `https://github.com/hosseinbahak/SE2`.
-3. Make development environment ready using commands below;
+3. Make development environment ready using commands below.
 
   ```bash
   git clone https://github.com/hosseinbahak/SE2 && cd SE2/moovie
