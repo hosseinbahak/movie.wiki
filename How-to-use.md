@@ -12,7 +12,7 @@ To run Moovie in development mode; Just use steps below:
   python -m venv .venv # Create virtualenv named .venv
   source .venv/bin/activate
   pip install -r requirements.txt
-  vim .env # and then put "SECRET_KEY=yoursecretkey" into that file
+  vim .env # and then put "SECRET_KEY=yoursecretkey API_KEY=yourapikey" into that file in separate lines
   python manage.py migrate  # Create database tables
   ```
 
@@ -33,7 +33,7 @@ If You're On A Windows Machine , Make Environment Ready By Following Steps Below
   virutalenv -p "PATH\TO\Python.exe" build # Give Full Path To python.exe
   build\Scripts\activate # Activate The Virutal Environment
   pip install -r requirements.txt
-  create .env # and then put "SECRET_KEY=yoursecretkey API_KEY=yourapikey" into that file
+  create .env # and then put "SECRET_KEY=yoursecretkey API_KEY=yourapikey" into that file in separate lines
   python manage.py migrate  # Create database tables
   ```
 
