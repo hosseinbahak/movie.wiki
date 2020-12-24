@@ -1,4 +1,5 @@
 # Documentations for APIs.
+You can also check out the /moovie/APIs.md
 
 ## /api/Actors/
 
@@ -13,7 +14,7 @@
     "name": "Tom Hanks",
     "gender": "M",
     "pic": "/pQFoyx7rp09CJTAb932F2g8Nlho.jpg",
-    "movie_ids": "862",
+    "movie_ids": "862,345,1778",
     "url": "http://127.0.0.1:8000/api/Actors/31"
   },
   {
@@ -21,7 +22,7 @@
     "name": "Tim Allen",
     "gender": "M",
     "pic": "/uX2xVf6pMmPepxnvFWyBtjexzgY.jpg",
-    "movie_ids": "862",
+    "movie_ids": "862,654,124,875",
     "url": "http://127.0.0.1:8000/api/Actors/12898"
   }
 ]
@@ -108,7 +109,7 @@ Example :
 }
 ```
 
-## /api/Movie/
+## /api/Movie/862
 
 - GET : returns a json
 - Input: movie_id
@@ -136,7 +137,7 @@ Example :
 ]
 ```
 
-## /api/Search/
+## /api/Search/?search=
 
 - GET : returns a json
 - Input: search
