@@ -178,3 +178,6 @@ Example :
 - GET : returns a json
 - Input: -
 - Output : movie details of top 20 movies sorted by most rate
+
+
+all the APIs got monitored by POSTMAN [here](https://documenter.getpostman.com/view/6087244/TVsyg6Co)
