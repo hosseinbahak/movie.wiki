@@ -1,1 +1,0 @@
-[POSTMAN API DOCUMENTS](https://documenter.getpostman.com/view/6087244/TVsyg6Co)
