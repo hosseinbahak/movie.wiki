@@ -1,6 +1,6 @@
 # Documentations for APIs.
 You can also check out the /moovie/APIs.md
-# ## **all the APIs got monitored by POSTMAN** _[here]_(https://documenter.getpostman.com/view/6087244/TVsyg6Co)
+## **all the APIs got monitored by POSTMAN** _[here]_(https://documenter.getpostman.com/view/6087244/TVsyg6Co)
 ## /api/Actors/
 
 - GET : returns a json
