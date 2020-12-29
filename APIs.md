@@ -1,6 +1,6 @@
 # Documentations for APIs.
 You can also check out the /moovie/APIs.md
-
+all the APIs got monitored by POSTMAN [here](https://documenter.getpostman.com/view/6087244/TVsyg6Co)
 ## /api/Actors/
 
 - GET : returns a json
@@ -180,4 +180,3 @@ Example :
 - Output : movie details of top 20 movies sorted by most rate
 
 
-all the APIs got monitored by POSTMAN [here](https://documenter.getpostman.com/view/6087244/TVsyg6Co)
