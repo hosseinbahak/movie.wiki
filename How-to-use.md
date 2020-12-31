@@ -12,14 +12,21 @@ To run Moovie in development mode; Just use steps below:
   python -m venv .venv # Create virtualenv named .venv
   source .venv/bin/activate
   pip install -r requirements.txt
-  vim .env # and then put "SECRET_KEY=yoursecretkey API_KEY=yourapikey" into that file in separate lines
   python manage.py migrate  # Create database tables
   ```
 
 4. Put your Dataset files in `SE2/moovie` directory. You can get csv files from this link [Movie Dataset](https://www.kaggle.com/rounakbanik/the-movies-dataset) and you can get your API_KEY from [here](https://www.themoviedb.org/signup)
-5. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
-6. Run `Moovie` using `python manage.py runserver`
-7. Go to [http://localhost:8000](http://localhost:8000) to see your Moovie version.
+5. create .env file in SE2/moovie and then put 
+  ```
+  #.env
+  SECRET_KEY=yoursecretkey 
+  API_KEY=yourapikey
+  ```
+into .env file.
+6. If you want to select only a portion of movies_metadata.csv and credits.csv files you can run SE2/moovie/scripts/* files. The first script is import_movies.py that prints only a small part of movies_metadata.csv file and then get the credits related to new movies_metadata with import_credits.py file.
+7. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
+8. Run `Moovie` using `python manage.py runserver`
+9. Go to [http://localhost:8000](http://localhost:8000) to see your Moovie version.
 
 ### Run on Windows
 If You're On A Windows Machine , Make Environment Ready By Following Steps Below:
@@ -33,14 +40,22 @@ If You're On A Windows Machine , Make Environment Ready By Following Steps Below
   virutalenv -p "PATH\TO\Python.exe" build # Give Full Path To python.exe
   build\Scripts\activate # Activate The Virutal Environment
   pip install -r requirements.txt
-  create .env # and then put "SECRET_KEY=yoursecretkey API_KEY=yourapikey" into that file in separate lines
   python manage.py migrate  # Create database tables
   ```
 
 4. Put your Dataset files in `SE2/moovie` directory. You can get csv files from this link [Movie Dataset](https://www.kaggle.com/rounakbanik/the-movies-dataset) and you can get your API_KEY from [here](https://www.themoviedb.org/signup)
-5. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
-6. Run `Moovie` using `python manage.py runserver`
-7. Go to [http://localhost:8000](http://localhost:8000) to see your Moovie version.
+5. create .env file in SE2/moovie and then put 
+  ```
+  #.env
+  SECRET_KEY=yoursecretkey 
+  API_KEY=yourapikey
+  ```
+into .env file.
+6. If you want to select only a portion of movies_metadata.csv and credits.csv files you can run SE2/moovie/scripts/* files. The first script is import_movies.py that prints only a small part of movies_metadata.csv file and then get the credits related to new movies_metadata with import_credits.py file.
+7. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
+8. Run `Moovie` using `python manage.py runserver`
+9. Go to [http://localhost:8000](http://localhost:8000) to see your Moovie version.
+
 
 ## Run tests
 
