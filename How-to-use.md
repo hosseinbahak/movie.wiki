@@ -23,6 +23,7 @@ To run Moovie in development mode; Just use steps below:
   API_KEY=yourapikey
   ```
 into .env file.
+
 6. If you want to select only a portion of movies_metadata.csv and credits.csv files you can run SE2/moovie/scripts/* files. The first script is import_movies.py that prints only a small part of movies_metadata.csv file and then get the credits related to new movies_metadata with import_credits.py file.
 7. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
 8. Run `Moovie` using `python manage.py runserver`
@@ -51,6 +52,7 @@ If You're On A Windows Machine , Make Environment Ready By Following Steps Below
   API_KEY=yourapikey
   ```
 into .env file.
+
 6. If you want to select only a portion of movies_metadata.csv and credits.csv files you can run SE2/moovie/scripts/* files. The first script is import_movies.py that prints only a small part of movies_metadata.csv file and then get the credits related to new movies_metadata with import_credits.py file.
 7. Run `python manage.py load_movies_metadata_data` to load your dataset into DB.
 8. Run `Moovie` using `python manage.py runserver`
